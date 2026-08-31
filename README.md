@@ -43,28 +43,28 @@ These are the different platforms used in the completion of the portal:
 <a id="scripts"></a>
 ### Script Folders: 
 #### FIMP-Portal : Where all of the front-end code is placed.
-↳ **src**
-  ↳ **layout:** Contains standard dashboard layout, sidebar/topbar specification, and notification bell layout.
-  ↳ **ui:** Contains UI specification for form fields, modal pop-ups, and status badge colors.
-  ↳ **constants:** Contains university department names, upload document types, and reminder types.
-  ↳ **contexts:** Contains contexts for seamlessly passing down data through React components.
-  ↳ **pages**
-    ↳ **admin:** Contains all of the admin profile pages.
-    ↳ **auth:** Contains login page and unauthorized page the user is redirected to if he/she fails to log in.
-    ↳ **dean:** Contains all of the dean profile pages.
-    ↳ **faculty:** Contains all of the faculty profile pages.
-  ↳ **routes:** Used to map specific URL paths to corresponding components.
-  ↳ **services:** Used to isolate utility functions into separate JavaScript files for the portal's different functionalities.
-  ↳ **styles:** Contains the stylesheet that specifies the portal's theme.
+↳ **src**<br>
+  ↳ **layout:** Contains standard dashboard layout, sidebar/topbar specification, and notification bell layout.<br>
+  ↳ **ui:** Contains UI specification for form fields, modal pop-ups, and status badge colors.<br>
+  ↳ **constants:** Contains university department names, upload document types, and reminder types.<br>
+  ↳ **contexts:** Contains contexts for seamlessly passing down data through React components.<br>
+  ↳ **pages**<br>
+    ↳ **admin:** Contains all of the admin profile pages.<br>
+    ↳ **auth:** Contains login page and unauthorized page the user is redirected to if he/she fails to log in.<br>
+    ↳ **dean:** Contains all of the dean profile pages.<br>
+    ↳ **faculty:** Contains all of the faculty profile pages.<br>
+  ↳ **routes:** Used to map specific URL paths to corresponding components.<br>
+  ↳ **services:** Used to isolate utility functions into separate JavaScript files for the portal's different functionalities.<br>
+  ↳ **styles:** Contains the stylesheet that specifies the portal's theme.<br>
 
 #### FIMP-API : Where all of the back-end code is placed.
-↳ **Controllers:** Contains all of the files that handle and process incoming HTTP requests for different portal components and features.
-↳ **Data:** Contains the database tables (entities) and a DbSeeder for supplying essential data for the database.
-↳ **DTOs:** Objects used to carry data between different processes.
-↳ **Helpers:** 
-↳ **Migrations:** Shows all of the DB migrations we made (changes that required DB changes).
-↳ **Models:** C# scripts that defines the DB tables for API interactions.
-↳ **Services:** Defines format for report generation and token generation when logging in.
+↳ **Controllers:** Contains all of the files that handle and process incoming HTTP requests for different portal components and features.<br>
+↳ **Data:** Contains the database tables (entities) and a DbSeeder for supplying essential data for the database.<br>
+↳ **DTOs:** Objects used to carry data between different processes.<br>
+↳ **Helpers:** <br>
+↳ **Migrations:** Shows all of the DB migrations we made (changes that required DB changes).<br>
+↳ **Models:** C# scripts that defines the DB tables for API interactions.<br>
+↳ **Services:** Defines format for report generation and token generation when logging in.<br>
 
 <a id="conclusion"></a>
 ### Conclusion:
