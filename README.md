@@ -3,6 +3,12 @@
 **Semester:** Summer 2025/2026
 **Students:** Sama Mohammed Albalooshi (202101604), Zainab Abbas Isa (202207120), Maram Fares Mohammad (202200283)
 
+### Table of Contents:
+1. [Project Description](#project-description)
+2. [Requirements](#requirements)
+3. [Script Folders](#scripts)
+4. [Conclusion](#conclusion)
+
 <a id="project-description"></a>
 ### Project Description:
 The goal of this project is to create a portal that the faculty of University of Bahrain can use to update personal information, as well as upload
@@ -26,12 +32,6 @@ The final prototype contains profiles for:
 2. Department summaries that display department statistics in an organized report.
 
 The portal also uses local authentication to secure user profiles and enforce the use of a strong password.
-
-### Table of Contents:
-1. [Project Description](#project-description)
-2. [Requirements](#requirements)
-3. [Script Folders](#scripts)
-4. [Conclusion](#conclusion)
 
 <a id="requirements"></a>
 ### Requirements:
