@@ -8,19 +8,20 @@
 The goal of this project is to create a portal that the faculty of University of Bahrain can use to update personal information, as well as upload
 teaching information every semester.
 The final prototype contains profiles for:
-* **Faculty**:
+
+**Faculty**:
 1. Dashboard that displays courses taught, total publications, profile completion, and semester submission progress.
 2. Profile information that can be edited or updated at any time.
 3. Options to upload courses taught that semester, CILO assessments for every course, and research publications.
 
-* **Administrator**:
+**Administrator**:
 1. Dashboard that displays total faculty, number of submissions and drafts that semester, and incomplete profiles.
 2. Faculty records with search and filter feature that allows the admin to look up specific faculty by name and filter by department and/or status
    (submitted, draft, approved) and approve if the submission is complete.
 3. Report generation page to view faculty summaries, teaching load reports, and publication information reports based on department.
 4. Reminders page to issue reminders when semester submissions have not been completed or profiles need to be updated.
 
-* **Dean**:
+**Dean**:
 1. Dashboard that displays statistics such as number of faculty, submission rate, total publications, total courses, and completion rate by department.
 2. Department summaries that display department statistics in an organized report.
 
@@ -44,18 +45,18 @@ These are the different platforms used in the completion of the portal:
 ### Script Folders: 
 #### FIMP-Portal : Where all of the front-end code is placed.
 ↳ **src**<br>
-  ↳ **layout:** Contains standard dashboard layout, sidebar/topbar specification, and notification bell layout.<br>
-  ↳ **ui:** Contains UI specification for form fields, modal pop-ups, and status badge colors.<br>
-  ↳ **constants:** Contains university department names, upload document types, and reminder types.<br>
-  ↳ **contexts:** Contains contexts for seamlessly passing down data through React components.<br>
-  ↳ **pages**<br>
-    ↳ **admin:** Contains all of the admin profile pages.<br>
-    ↳ **auth:** Contains login page and unauthorized page the user is redirected to if he/she fails to log in.<br>
-    ↳ **dean:** Contains all of the dean profile pages.<br>
-    ↳ **faculty:** Contains all of the faculty profile pages.<br>
-  ↳ **routes:** Used to map specific URL paths to corresponding components.<br>
-  ↳ **services:** Used to isolate utility functions into separate JavaScript files for the portal's different functionalities.<br>
-  ↳ **styles:** Contains the stylesheet that specifies the portal's theme.<br>
+&ensp;↳ **layout:** Contains standard dashboard layout, sidebar/topbar specification, and notification bell layout.<br>
+&ensp;↳ **ui:** Contains UI specification for form fields, modal pop-ups, and status badge colors.<br>
+&ensp;↳ **constants:** Contains university department names, upload document types, and reminder types.<br>
+&ensp;↳ **contexts:** Contains contexts for seamlessly passing down data through React components.<br>
+&ensp;↳ **pages**<br>
+&emsp;↳ **admin:** Contains all of the admin profile pages.<br>
+&emsp;↳ **auth:** Contains login page and unauthorized page the user is redirected to if he/she fails to log in.<br>
+&emsp;↳ **dean:** Contains all of the dean profile pages.<br>
+&emsp;↳ **faculty:** Contains all of the faculty profile pages.<br>
+&ensp;↳ **routes:** Used to map specific URL paths to corresponding components.<br>
+&ensp;↳ **services:** Used to isolate utility functions into separate JavaScript files for the portal's different functionalities.<br>
+&ensp;↳ **styles:** Contains the stylesheet that specifies the portal's theme.<br>
 
 #### FIMP-API : Where all of the back-end code is placed.
 ↳ **Controllers:** Contains all of the files that handle and process incoming HTTP requests for different portal components and features.<br>
